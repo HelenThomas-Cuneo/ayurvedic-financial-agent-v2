@@ -1,0 +1,11 @@
+# Ayurvedic Financial Agent - Python Dependencies
+# Install with: pip3 install -r requirements.txt
+
+# JWT token generation with ES256 (ECDSA) support
+PyJWT[crypto]>=2.8.0
+
+# Cryptographic operations for JWT signing
+cryptography>=41.0.0
+
+# HTTP requests to Coinbase API
+requests>=2.31.0
